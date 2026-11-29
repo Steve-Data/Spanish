@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-29",
-      "targets": [
-        "atenazar",
-        "un vericueto",
-        "la soltura",
-        "desbocado",
-        "refunfuñar",
-        "desperdigados",
-        "verse abocado a",
-        "el recorrido",
-        "estar reventado",
-        "constatar"
-      ],
-      "generated_at": "2026-09-29T05:00:31"
-    },
-    {
       "date": "2026-09-30",
       "targets": [
         "atenazar",
@@ -959,6 +943,22 @@
         "desenmarañar"
       ],
       "generated_at": "2026-11-28T05:00:24"
+    },
+    {
+      "date": "2026-11-29",
+      "targets": [
+        "el piringundín",
+        "a desgano",
+        "darse manija",
+        "sí que",
+        "desparramada",
+        "por despecho",
+        "ociosas",
+        "hacer tabla rasa",
+        "un facón",
+        "desbordado"
+      ],
+      "generated_at": "2026-11-29T05:00:24"
     }
   ]
 }
