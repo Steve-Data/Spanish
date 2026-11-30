@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-30",
-      "targets": [
-        "atenazar",
-        "porfiada",
-        "desaforado",
-        "encarecidamente",
-        "un vericueto",
-        "refunfuñar",
-        "embaucar",
-        "causar estragos",
-        "por despecho",
-        "embestir"
-      ],
-      "generated_at": "2026-09-30T05:00:24"
-    },
-    {
       "date": "2026-10-01",
       "targets": [
         "atenazar",
@@ -959,6 +943,22 @@
         "desbordado"
       ],
       "generated_at": "2026-11-29T05:00:24"
+    },
+    {
+      "date": "2026-11-30",
+      "targets": [
+        "el piringundín",
+        "están embobados",
+        "a desgano",
+        "las fauces",
+        "hacer jugar eso a su favor",
+        "la soltura",
+        "pretendidamente",
+        "pérfida",
+        "hacer tabla rasa",
+        "escamosa"
+      ],
+      "generated_at": "2026-11-30T05:00:24"
     }
   ]
 }
