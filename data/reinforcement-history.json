@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-01",
-      "targets": [
-        "atenazar",
-        "porfiada",
-        "la soltura",
-        "el resquicio",
-        "repantigadas",
-        "azuzar",
-        "azorado",
-        "constatar",
-        "calabozo",
-        "desplomarse"
-      ],
-      "generated_at": "2026-10-01T05:00:24"
-    },
-    {
       "date": "2026-10-02",
       "targets": [
         "atenazar",
@@ -959,6 +943,22 @@
         "escamosa"
       ],
       "generated_at": "2026-11-30T05:00:24"
+    },
+    {
+      "date": "2026-12-01",
+      "targets": [
+        "el piringundín",
+        "sí que",
+        "darse manija",
+        "traspasar",
+        "avispado",
+        "extraviada",
+        "por despecho",
+        "roñosa",
+        "se apretujó",
+        "se desbocó"
+      ],
+      "generated_at": "2026-12-01T05:00:24"
     }
   ]
 }
