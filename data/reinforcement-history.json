@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-02",
-      "targets": [
-        "atenazar",
-        "la soltura",
-        "un vericueto",
-        "echar a perder",
-        "refunfuñar",
-        "no dar pie con bola",
-        "el caño del arma",
-        "pérfida",
-        "no estar para hacer algo",
-        "apabullante"
-      ],
-      "generated_at": "2026-10-02T05:00:24"
-    },
-    {
       "date": "2026-10-03",
       "targets": [
         "atenazar",
@@ -959,6 +943,22 @@
         "se desbocó"
       ],
       "generated_at": "2026-12-01T05:00:24"
+    },
+    {
+      "date": "2026-12-02",
+      "targets": [
+        "el piringundín",
+        "sí que",
+        "están embobados",
+        "desdeñosa",
+        "la colilla",
+        "desdichado",
+        "hacer tabla rasa",
+        "aflorar",
+        "afanarse",
+        "recular"
+      ],
+      "generated_at": "2026-12-02T05:00:23"
     }
   ]
 }
