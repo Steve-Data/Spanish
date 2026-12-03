@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-03",
-      "targets": [
-        "atenazar",
-        "la soltura",
-        "echar a perder",
-        "remolcar",
-        "pasmada",
-        "azorado",
-        "qué guachada",
-        "alejamiento",
-        "obnubilarse",
-        "cabrear"
-      ],
-      "generated_at": "2026-10-03T05:00:24"
-    },
-    {
       "date": "2026-10-04",
       "targets": [
         "la soltura",
@@ -959,6 +943,22 @@
         "recular"
       ],
       "generated_at": "2026-12-02T05:00:23"
+    },
+    {
+      "date": "2026-12-03",
+      "targets": [
+        "el piringundín",
+        "están embobados",
+        "impelido",
+        "desbocado",
+        "embaucar",
+        "por despecho",
+        "anonadado",
+        "encarecidamente",
+        "engreído",
+        "empañar"
+      ],
+      "generated_at": "2026-12-03T05:00:24"
     }
   ]
 }

@@ -1,60 +1,60 @@
 # Spanish Reinforcement Words
 
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 Use these exact Spanish targets in today's Spanish practice. Work them naturally into exercises.
 
 1. **el piringundín** - seedy bar; low-class nightclub (Arg)
-2. **sí que** - really; certainly; indeed
-3. **están embobados** - to be stunned; to be spellbound; to be dumbfounded (not: están embelezados)
-4. **desdeñosa** - disdainful; scornful; contemptuous (adj)
-5. **la colilla** - cigarette butt
-6. **desdichado** - unfortunate; wretched; unlucky; miserable (adj)
-7. **hacer tabla rasa** - to wipe the slate clean; to start afresh
-8. **aflorar** - to emerge; to surface; to bloom; to come to light
-9. **afanarse** - to strive; to toil; to work hard (not: esmerarse)
-10. **recular** - to back up; to retreat; to back down
+2. **están embobados** - to be stunned; to be spellbound; to be dumbfounded (not: están embelezados)
+3. **impelido** - driven; compelled
+4. **desbocado** - out of control; runaway; baggy
+5. **embaucar** - to deceive; to swindle; to trick; to con
+6. **por despecho** - out of spite; out of resentment
+7. **anonadado** - dumbfounded; stunned; speechless
+8. **encarecidamente** - earnestly; urgently; strongly
+9. **engreído** - vain; conceited; stuck-up
+10. **empañar** - to fog up; to tarnish; to blur
 
 ## Context
 
 These were selected from Anki review history, with priority for recent misses, repeated lapses, and short intervals.
 
 1. **el piringundín**
-   - Why selected: 12 lifetime misses; recent miss 7d, 7d, 7d; 2 lapses; short 2d interval
+   - Why selected: 12 lifetime misses; recent miss 8d, 8d, 8d; 2 lapses; short 2d interval
    - Anki sentence: La policía cerró el piringundín por las peleas de cada noche.
 
-2. **sí que**
-   - Why selected: 9 lifetime misses; recent miss 6d, 7d, 7d; 4 lapses; short 1d interval
-   - Anki sentence: Esta vez sí que tenemos un problema serio.
-
-3. **están embobados**
-   - Why selected: 37 lifetime misses; recent miss 5d, 22d, 23d; 30 lapses; short 1d interval
+2. **están embobados**
+   - Why selected: 38 lifetime misses; recent miss 6d, 23d, 24d; 31 lapses; short 1d interval
    - Anki sentence: A veces, los estudiantes están embobados cuando comienzan a aprender un nuevo idioma.
 
-4. **desdeñosa**
-   - Why selected: 39 lifetime misses; recent miss 5d, 25d, 25d; 26 lapses; short 4d interval
-   - Anki sentence: Es difícil no sentirse herido cuando alguien es tan desdeñosa al hablar.
+3. **impelido**
+   - Why selected: 9 lifetime misses; recent miss 1d, 1d, 4d; 1 lapse; short 1d interval
+   - Anki sentence: Se sintió impelido por la curiosidad a abrir aquella puerta.
 
-5. **la colilla**
-   - Why selected: 12 lifetime misses; 4 lapses; short 13d interval
-   - Anki sentence: Apagó la colilla antes de tirarla.
+4. **desbocado**
+   - Why selected: 33 lifetime misses; recent miss 1d, 1d, 12d; 15 lapses; short 1d interval
+   - Anki sentence: El caballo corrió desbocado por la calle.
 
-6. **desdichado**
-   - Why selected: 43 lifetime misses; recent miss 4d; 30 lapses; short 6d interval
-   - Anki sentence: Es desdichado no poder encontrar la felicidad en la vida.
+5. **embaucar**
+   - Why selected: 37 lifetime misses; recent miss 8d, 8d, 24d; 24 lapses; short 3d interval
+   - Anki sentence: Es fácil embaucar a las personas cuando están distraídas.
 
-7. **hacer tabla rasa**
-   - Why selected: 7 lifetime misses; recent miss 24d, 25d, 25d; 5 lapses; short 7d interval
-   - Anki sentence: Decidieron hacer tabla rasa y empezar de nuevo.
+6. **por despecho**
+   - Why selected: 39 lifetime misses; recent miss 13d, 24d, 26d; 28 lapses; short 8d interval
+   - Anki sentence: Ella decidió ir a la fiesta por despecho, ya que no quería quedarse en casa sola.
 
-8. **aflorar**
-   - Why selected: 15 lifetime misses; recent miss 3d, 3d, 16d; 9 lapses; short 2d interval
-   - Anki sentence: Los sentimientos pueden aflorar cuando menos lo esperamos.
+7. **anonadado**
+   - Why selected: 18 lifetime misses; recent miss 2d, 17d; 10 lapses; short 3d interval
+   - Anki sentence: Se quedó anonadado al escuchar la noticia.
 
-9. **afanarse**
-   - Why selected: 24 lifetime misses; recent miss 25d; 18 lapses; short 12d interval
-   - Anki sentence: Ella afanarse por estudiar cada día para mejorar en sus clases.
+8. **encarecidamente**
+   - Why selected: 11 lifetime misses; recent miss 14d, 16d; 7 lapses; short 9d interval
+   - Anki sentence: Le pidió encarecidamente que encontrara a su perro perdido.
 
-10. **recular**
-   - Why selected: 6 lifetime misses; recent miss 5d, 11d, 21d; 4 lapses; short 4d interval
-   - Anki sentence: Al ver el peligro, tuvo que recular unos pasos.
+9. **engreído**
+   - Why selected: 24 lifetime misses; recent miss 4d; 17 lapses; short 5d interval
+   - Anki sentence: No me gusta su actitud, es muy engreído.
+
+10. **empañar**
+   - Why selected: 40 lifetime misses; recent miss 19d; 34 lapses; short 7d interval
+   - Anki sentence: El vapor puede empañar los espejos del baño.
