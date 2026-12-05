@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-05",
-      "targets": [
-        "atenazar",
-        "desaforado",
-        "la soltura",
-        "echar a perder",
-        "el barquinazo",
-        "olor a encierro",
-        "verse abocado a",
-        "azorado",
-        "hacer oídos sordos a algo",
-        "avivar"
-      ],
-      "generated_at": "2026-10-05T05:00:24"
-    },
-    {
       "date": "2026-10-06",
       "targets": [
         "desbocado",
@@ -959,6 +943,22 @@
         "una pepa"
       ],
       "generated_at": "2026-12-04T05:00:24"
+    },
+    {
+      "date": "2026-12-05",
+      "targets": [
+        "el piringundín",
+        "pocilga",
+        "están embobados",
+        "alharaca",
+        "a suerte y verdad",
+        "susodicho",
+        "por despecho",
+        "el latón",
+        "abocarse a",
+        "un boquete"
+      ],
+      "generated_at": "2026-12-05T05:00:25"
     }
   ]
 }
