@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-06",
-      "targets": [
-        "desbocado",
-        "atenazar",
-        "desaforado",
-        "ociosas",
-        "porfiada",
-        "embaucar",
-        "aventar",
-        "mear fuera del tarro",
-        "la baulera",
-        "el canto del cisne"
-      ],
-      "generated_at": "2026-10-06T05:00:23"
-    },
-    {
       "date": "2026-10-07",
       "targets": [
         "desbocado",
@@ -959,6 +943,22 @@
         "un boquete"
       ],
       "generated_at": "2026-12-05T05:00:25"
+    },
+    {
+      "date": "2026-12-06",
+      "targets": [
+        "pocilga",
+        "impelido",
+        "están embobados",
+        "un vericueto",
+        "anonadado",
+        "una pepa",
+        "encarecidamente",
+        "por despecho",
+        "un facón",
+        "imputar"
+      ],
+      "generated_at": "2026-12-06T05:00:24"
     }
   ]
 }
