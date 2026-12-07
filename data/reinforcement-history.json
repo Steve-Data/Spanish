@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-07",
-      "targets": [
-        "desbocado",
-        "atenazar",
-        "desaforado",
-        "un vericueto",
-        "irrisoriamente",
-        "extrañada",
-        "un berretín",
-        "qué guachada",
-        "perilla",
-        "berreta"
-      ],
-      "generated_at": "2026-10-07T05:00:24"
-    },
-    {
       "date": "2026-10-08",
       "targets": [
         "desbocado",
@@ -959,6 +943,22 @@
         "imputar"
       ],
       "generated_at": "2026-12-06T05:00:24"
+    },
+    {
+      "date": "2026-12-07",
+      "targets": [
+        "pocilga",
+        "desbocado",
+        "están embobados",
+        "el piringundín",
+        "titilar",
+        "aprobar",
+        "no sentirse con fuerzas",
+        "hacer tabla rasa",
+        "farragoso",
+        "la soltura"
+      ],
+      "generated_at": "2026-12-07T05:00:26"
     }
   ]
 }
