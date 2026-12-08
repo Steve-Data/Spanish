@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-08",
-      "targets": [
-        "desbocado",
-        "un facón",
-        "irrisoriamente",
-        "hacerse una paja",
-        "desperdigados",
-        "peripecias",
-        "anonadado",
-        "constatar",
-        "ser la posta",
-        "empañar"
-      ],
-      "generated_at": "2026-10-08T05:00:24"
-    },
-    {
       "date": "2026-10-09",
       "targets": [
         "la colilla",
@@ -959,6 +943,22 @@
         "la soltura"
       ],
       "generated_at": "2026-12-07T05:00:26"
+    },
+    {
+      "date": "2026-12-08",
+      "targets": [
+        "pocilga",
+        "desbocado",
+        "darse manija",
+        "con todo",
+        "alharaca",
+        "abrirse de",
+        "la colilla",
+        "encarecidamente",
+        "incidir en",
+        "las fauces"
+      ],
+      "generated_at": "2026-12-08T05:00:26"
     }
   ]
 }

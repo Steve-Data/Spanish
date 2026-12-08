@@ -1,19 +1,19 @@
 # Spanish Reinforcement Words
 
-Updated: 2026-12-07
+Updated: 2026-12-08
 
 Use these exact Spanish targets in today's Spanish practice. Work them naturally into exercises.
 
 1. **pocilga** - pigsty; filthy or contemptible place
 2. **desbocado** - out of control; runaway; baggy
-3. **están embobados** - to be stunned; to be spellbound; to be dumbfounded (not: están embelezados)
-4. **el piringundín** - seedy bar; low-class nightclub (Arg)
-5. **titilar** - to twinkle; to flicker
-6. **aprobar** - to pass; to endorse; to approve
-7. **no sentirse con fuerzas** - not to feel strong enough; not to feel up to it
-8. **hacer tabla rasa** - to wipe the slate clean; to start afresh
-9. **farragoso** - long-winded and confusing; cumbersome; hard to follow
-10. **la soltura** - ease; fluency; confident skill
+3. **darse manija** - to get oneself worked up (Arg)
+4. **con todo** - nevertheless; even so
+5. **alharaca** - fuss
+6. **abrirse de** - to withdraw from; to distance oneself from (Arg)
+7. **la colilla** - cigarette butt
+8. **encarecidamente** - earnestly; urgently; strongly
+9. **incidir en** - to affect; to influence; to have an effect on
+10. **las fauces** - jaws; maw
 
 ## Context
 
@@ -21,41 +21,41 @@ These were selected from Anki review history, with priority for recent misses, r
 
 1. **pocilga**
    - Base form: la pocilga
-   - Why selected: 13 lifetime misses; recent miss 1d, 1d, 4d; 1 lapse; short 1d interval
+   - Why selected: 15 lifetime misses; recent miss 1d, 2d, 2d; 2 lapses; short 1d interval
    - Anki sentence: Como si esta pocilga que llama empresa valiese algo.
 
 2. **desbocado**
-   - Why selected: 33 lifetime misses; recent miss 5d, 5d, 16d; 15 lapses; short 2d interval
+   - Why selected: 33 lifetime misses; recent miss 6d, 6d, 17d; 15 lapses; short 4d interval
    - Anki sentence: El caballo corrió desbocado por la calle.
 
-3. **están embobados**
-   - Why selected: 38 lifetime misses; recent miss 8d, 10d, 27d; 31 lapses; short 3d interval
-   - Anki sentence: A veces, los estudiantes están embobados cuando comienzan a aprender un nuevo idioma.
+3. **darse manija**
+   - Why selected: 11 lifetime misses; recent miss 13d, 14d, 14d; 5 lapses; short 1d interval
+   - Anki sentence: Intentó dejar de darse manija con problemas que todavía no habían ocurrido.
 
-4. **el piringundín**
-   - Why selected: 12 lifetime misses; recent miss 12d, 12d, 12d; 2 lapses; short 4d interval
-   - Anki sentence: La policía cerró el piringundín por las peleas de cada noche.
+4. **con todo**
+   - Why selected: 12 lifetime misses; recent miss 9d, 29d, 29d; 7 lapses; short 2d interval
+   - Anki sentence: El riesgo era alto; con todo, decidió seguir adelante.
 
-5. **titilar**
-   - Why selected: 6 lifetime misses; recent miss 3d, 4d, 4d; 2 lapses; short 1d interval
-   - Anki sentence: A lo lejos, una luz empezó a titilar en la oscuridad.
+5. **alharaca**
+   - Why selected: 16 lifetime misses; recent miss 5d, 5d, 24d; 9 lapses; short 2d interval
+   - Anki sentence: Prefiero inteligencia en las sombras, sin alharaca.
 
-6. **aprobar**
-   - Why selected: 16 lifetime misses; recent miss 6d, 8d, 8d; 11 lapses; short 4d interval
-   - Anki sentence: Los estudiantes deben estudiar para aprobar el examen.
+6. **abrirse de**
+   - Why selected: 7 lifetime misses; recent miss 2d, 6d, 6d; 4 lapses; short 2d interval
+   - Anki sentence: Quería abrirse de los negocios dudosos antes de que fuera tarde.
 
-7. **no sentirse con fuerzas**
-   - Why selected: 7 lifetime misses; recent miss 4d, 4d, 21d; 3 lapses; short 3d interval
-   - Anki sentence: Después de la enfermedad, empezó a no sentirse con fuerzas para salir.
+7. **la colilla**
+   - Why selected: 12 lifetime misses; 4 lapses; short 13d interval
+   - Anki sentence: Apagó la colilla antes de tirarla.
 
-8. **hacer tabla rasa**
-   - Why selected: 7 lifetime misses; recent miss 29d, 30d, 30d; 5 lapses; short 13d interval
-   - Anki sentence: Decidieron hacer tabla rasa y empezar de nuevo.
+8. **encarecidamente**
+   - Why selected: 11 lifetime misses; recent miss 19d, 21d; 7 lapses; short 9d interval
+   - Anki sentence: Le pidió encarecidamente que encontrara a su perro perdido.
 
-9. **farragoso**
-   - Why selected: 6 lifetime misses; recent miss 8d, 12d, 12d; 2 lapses; short 6d interval
-   - Anki sentence: El informe era tan farragoso que costaba entender sus conclusiones.
+9. **incidir en**
+   - Why selected: 47 lifetime misses; recent miss 28d, 29d; 32 lapses; short 11d interval
+   - Anki sentence: La falta de sueño puede incidir en tu rendimiento.
 
-10. **la soltura**
-   - Why selected: 14 lifetime misses; 7 lapses; 15d interval
-   - Anki sentence: Todos admiraban la soltura con la que tocaba el piano.
+10. **las fauces**
+   - Why selected: 6 lifetime misses; recent miss 9d, 9d, 9d; 2 lapses; short 4d interval
+   - Anki sentence: El cocodrilo abrió las fauces y mostró sus dientes.
