@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-09",
-      "targets": [
-        "la colilla",
-        "desbocado",
-        "desaforado",
-        "ociosas",
-        "la soltura",
-        "no dar pie con bola",
-        "diseminados",
-        "azorado",
-        "la bóveda",
-        "qué guachada"
-      ],
-      "generated_at": "2026-10-09T05:00:25"
-    },
-    {
       "date": "2026-10-10",
       "targets": [
         "desbocado",
@@ -959,6 +943,22 @@
         "las fauces"
       ],
       "generated_at": "2026-12-08T05:00:26"
+    },
+    {
+      "date": "2026-12-09",
+      "targets": [
+        "pocilga",
+        "desbocado",
+        "darse manija",
+        "están embobados",
+        "a desgano",
+        "impelido",
+        "un vericueto",
+        "hurtar",
+        "la barba candado",
+        "disparatado"
+      ],
+      "generated_at": "2026-12-09T05:00:24"
     }
   ]
 }
