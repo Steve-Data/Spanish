@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-10",
-      "targets": [
-        "desbocado",
-        "un facón",
-        "la colilla",
-        "combado",
-        "una andanada",
-        "los andamios",
-        "escabroso",
-        "agredido",
-        "a destajo",
-        "subido de tono"
-      ],
-      "generated_at": "2026-10-10T05:00:24"
-    },
-    {
       "date": "2026-10-11",
       "targets": [
         "desbocado",
@@ -959,6 +943,22 @@
         "disparatado"
       ],
       "generated_at": "2026-12-09T05:00:24"
+    },
+    {
+      "date": "2026-12-10",
+      "targets": [
+        "pocilga",
+        "a desgano",
+        "darse manija",
+        "desbocado",
+        "refunfuñar",
+        "traspasar",
+        "escocían",
+        "hacer un rasguño",
+        "irrisoriamente",
+        "cangrejos"
+      ],
+      "generated_at": "2026-12-10T05:00:23"
     }
   ]
 }
