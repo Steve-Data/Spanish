@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-12",
-      "targets": [
-        "desbocado",
-        "un facón",
-        "la colilla",
-        "atenazar",
-        "remisos",
-        "morador",
-        "acoplarse",
-        "estar abarrotado",
-        "idónea",
-        "pérfida"
-      ],
-      "generated_at": "2026-10-12T05:00:24"
-    },
-    {
       "date": "2026-10-13",
       "targets": [
         "desbocado",
@@ -959,6 +943,22 @@
         "soberbio"
       ],
       "generated_at": "2026-12-11T05:00:24"
+    },
+    {
+      "date": "2026-12-12",
+      "targets": [
+        "pocilga",
+        "guardarse de",
+        "a desgano",
+        "están embobados",
+        "periplo",
+        "con todo",
+        "bajar un cambio",
+        "encarecidamente",
+        "pérfida",
+        "divisar"
+      ],
+      "generated_at": "2026-12-12T05:00:24"
     }
   ]
 }
