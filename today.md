@@ -1,19 +1,19 @@
 # Spanish Reinforcement Words
 
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 Use these exact Spanish targets in today's Spanish practice. Work them naturally into exercises.
 
 1. **pocilga** - pigsty; filthy or contemptible place
-2. **guardarse de** - to take care not to; to refrain from
-3. **a desgano** - reluctantly; unwillingly (not: a reacio)
-4. **están embobados** - to be stunned; to be spellbound; to be dumbfounded (not: están embelezados)
-5. **periplo** - long journey; voyage; odyssey
-6. **con todo** - nevertheless; even so
-7. **bajar un cambio** - to calm down; to ease up (Arg)
-8. **encarecidamente** - earnestly; urgently; strongly
-9. **pérfida** - treacherous, deceitful, malicious, false-hearted
-10. **divisar** - to make out; to spot; to catch sight of
+2. **impelido** - driven; compelled
+3. **guardarse de** - to take care not to; to refrain from
+4. **a desgano** - reluctantly; unwillingly (not: a reacio)
+5. **sí que** - really; certainly; indeed
+6. **se pegó algo** - caught something; contracted something
+7. **ociosas** - idle; inactive; unoccupied; pointless
+8. **carencias** - lacks, shortages, deficiencies; things that are missing or insufficient
+9. **avispado** - sharp, quick-witted, alert; street-smart
+10. **roñosa** - mangy; filthy; shabby; miserly
 
 ## Context
 
@@ -21,42 +21,44 @@ These were selected from Anki review history, with priority for recent misses, r
 
 1. **pocilga**
    - Base form: la pocilga
-   - Why selected: 17 lifetime misses; recent miss 5d, 6d, 6d; 3 lapses; short 2d interval
+   - Why selected: 17 lifetime misses; recent miss 6d, 7d, 7d; 3 lapses; short 2d interval
    - Anki sentence: Como si esta pocilga que llama empresa valiese algo.
 
-2. **guardarse de**
-   - Why selected: 11 lifetime misses; recent miss 22d, 24d, 26d; 5 lapses; short 2d interval
+2. **impelido**
+   - Why selected: 12 lifetime misses; recent miss 3d, 11d, 11d; 3 lapses; short 1d interval
+   - Anki sentence: Se sintió impelido por la curiosidad a abrir aquella puerta.
+
+3. **guardarse de**
+   - Why selected: 11 lifetime misses; recent miss 23d, 25d, 27d; 5 lapses; short 2d interval
    - Anki sentence: Prefirió guardarse de revelar el secreto.
 
-3. **a desgano**
-   - Why selected: 15 lifetime misses; recent miss 9d, 15d, 17d; 12 lapses; short 3d interval
+4. **a desgano**
+   - Why selected: 15 lifetime misses; recent miss 10d, 16d, 18d; 12 lapses; short 3d interval
    - Anki sentence: El oficial tomó la denuncia a desgano.
 
-4. **están embobados**
-   - Why selected: 38 lifetime misses; recent miss 12d, 13d, 15d; 31 lapses; short 5d interval
-   - Anki sentence: A veces, los estudiantes están embobados cuando comienzan a aprender un nuevo idioma.
+5. **sí que**
+   - Why selected: 10 lifetime misses; recent miss 17d, 18d, 18d; 5 lapses; short 4d interval
+   - Anki sentence: Esta vez sí que tenemos un problema serio.
 
-5. **periplo**
-   - Base form: el periplo
-   - Why selected: 7 lifetime misses; recent miss 7d, 8d, 8d; 3 lapses; short 2d interval
-   - Anki sentence: Parecía un croquis de orientación usado por un loco, en un periplo interior que existía solo en su mente.
+6. **se pegó algo**
+   - Base form: pegarse algo
+   - Why selected: 6 lifetime misses; recent miss 5d, 7d, 7d; 2 lapses; short 2d interval
+   - Anki sentence: Quizás ella se pegó algo infeccioso.
 
-6. **con todo**
-   - Why selected: 12 lifetime misses; recent miss 5d, 13d; 7 lapses; short 4d interval
-   - Anki sentence: El riesgo era alto; con todo, decidió seguir adelante.
+7. **ociosas**
+   - Base form: ocioso
+   - Why selected: 18 lifetime misses; recent miss 7d, 28d; 13 lapses; short 6d interval
+   - Anki sentence: Las tardes ociosas le parecían interminables.
 
-7. **bajar un cambio**
-   - Why selected: 7 lifetime misses; recent miss 17d, 17d, 17d; 1 lapse; short 6d interval
-   - Anki sentence: La discusión se estaba calentando y decidieron bajar un cambio.
+8. **carencias**
+   - Why selected: 31 lifetime misses; recent miss 1d, 11d; 28 lapses; short 2d interval
+   - Anki sentence: Él es el encargado de detectar las carencias y ayudar a solventarlas.
 
-8. **encarecidamente**
-   - Why selected: 11 lifetime misses; recent miss 23d, 25d; 7 lapses; short 10d interval
-   - Anki sentence: Le pidió encarecidamente que encontrara a su perro perdido.
+9. **avispado**
+   - Why selected: 31 lifetime misses; recent miss 19d, 19d; 25 lapses; short 6d interval
+   - Anki sentence: Su abogado más avispado consiguió un mejor trato.
 
-9. **pérfida**
-   - Why selected: 19 lifetime misses; recent miss 27d, 27d; 12 lapses; short 10d interval
-   - Anki sentence: Lourdes podía ser hiriente y pérfida con sus propias hijas.
-
-10. **divisar**
-   - Why selected: 12 lifetime misses; recent miss 6d, 6d; 7 lapses; short 3d interval
-   - Anki sentence: Desde la cima de la montaña, es posible divisar el hermoso valle.
+10. **roñosa**
+   - Base form: roñoso
+   - Why selected: 12 lifetime misses; 3 lapses; 16d interval
+   - Anki sentence: Ni siquiera mandó una roñosa nota para disculparse.

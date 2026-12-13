@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-13",
-      "targets": [
-        "desbocado",
-        "un facón",
-        "la colilla",
-        "traspasar",
-        "desbordado",
-        "engreído",
-        "embaucar",
-        "desoír",
-        "desenmarañar",
-        "cabrear"
-      ],
-      "generated_at": "2026-10-13T05:00:25"
-    },
-    {
       "date": "2026-10-14",
       "targets": [
         "desbocado",
@@ -959,6 +943,22 @@
         "divisar"
       ],
       "generated_at": "2026-12-12T05:00:24"
+    },
+    {
+      "date": "2026-12-13",
+      "targets": [
+        "pocilga",
+        "impelido",
+        "guardarse de",
+        "a desgano",
+        "sí que",
+        "se pegó algo",
+        "ociosas",
+        "carencias",
+        "avispado",
+        "roñosa"
+      ],
+      "generated_at": "2026-12-13T05:00:24"
     }
   ]
 }
