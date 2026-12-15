@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-15",
-      "targets": [
-        "desbocado",
-        "la colilla",
-        "desaforado",
-        "retozar",
-        "encarecidamente",
-        "olor a encierro",
-        "irrebatible",
-        "azuzar",
-        "alevoso",
-        "el contrincante"
-      ],
-      "generated_at": "2026-10-15T05:00:25"
-    },
-    {
       "date": "2026-10-16",
       "targets": [
         "desbocado",
@@ -959,6 +943,22 @@
         "a suerte y verdad"
       ],
       "generated_at": "2026-12-14T05:00:26"
+    },
+    {
+      "date": "2026-12-15",
+      "targets": [
+        "pocilga",
+        "impelido",
+        "guardarse de",
+        "el piringundín",
+        "titilar",
+        "anonadado",
+        "alharaca",
+        "pérfida",
+        "aprobar",
+        "desparramada"
+      ],
+      "generated_at": "2026-12-15T05:00:24"
     }
   ]
 }
