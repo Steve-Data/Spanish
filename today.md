@@ -1,19 +1,19 @@
 # Spanish Reinforcement Words
 
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Use these exact Spanish targets in today's Spanish practice. Work them naturally into exercises.
 
 1. **pocilga** - pigsty; filthy or contemptible place
-2. **impelido** - driven; compelled
-3. **guardarse de** - to take care not to; to refrain from
-4. **darse de baja** - to unsubscribe; to cancel a membership or service
-5. **periplo** - long journey; voyage; odyssey
-6. **farragoso** - long-winded and confusing; cumbersome; hard to follow
-7. **carencias** - lacks, shortages, deficiencies; things that are missing or insufficient
-8. **susodicho** - aforementioned
-9. **un allegado** - a close friend; a close associate
-10. **desbordado** - overwhelmed
+2. **el latón** - brass
+3. **impelido** - driven; compelled
+4. **salir despedido** - to be sent flying; to be thrown clear
+5. **titilar** - to twinkle; to flicker
+6. **cuneta** - ditch; gutter
+7. **se desbocó** - to run away; to bolt
+8. **escocían** - stung; smarted; burned
+9. **aprobar** - to pass; to endorse; to approve
+10. **porque sí** - just because; for no reason
 
 ## Context
 
@@ -21,42 +21,43 @@ These were selected from Anki review history, with priority for recent misses, r
 
 1. **pocilga**
    - Base form: la pocilga
-   - Why selected: 21 lifetime misses; recent miss 9d, 10d, 10d; 5 lapses; short 1d interval
+   - Why selected: 21 lifetime misses; recent miss 10d, 11d, 11d; 5 lapses; short 2d interval
    - Anki sentence: Como si esta pocilga que llama empresa valiese algo.
 
-2. **impelido**
-   - Why selected: 12 lifetime misses; recent miss 6d, 14d, 14d; 3 lapses; short 2d interval
+2. **el latón**
+   - Why selected: 11 lifetime misses; recent miss 15d, 15d, 15d; 4 lapses; short 2d interval
+   - Anki sentence: Para fabricar la placa, eligieron el latón en vez del bronce.
+
+3. **impelido**
+   - Why selected: 12 lifetime misses; recent miss 7d, 15d, 15d; 3 lapses; short 2d interval
    - Anki sentence: Se sintió impelido por la curiosidad a abrir aquella puerta.
 
-3. **guardarse de**
-   - Why selected: 11 lifetime misses; recent miss 26d, 28d, 30d; 5 lapses; short 3d interval
-   - Anki sentence: Prefirió guardarse de revelar el secreto.
+4. **salir despedido**
+   - Why selected: 13 lifetime misses; recent miss 1d, 1d, 5d; 7 lapses; short 2d interval
+   - Anki sentence: El pasajero podría salir despedido si no usa el cinturón.
 
-4. **darse de baja**
-   - Why selected: 9 lifetime misses; recent miss 25d, 25d, 25d; 5 lapses; short 2d interval
-   - Anki sentence: Decidió darse de baja del servicio porque ya no lo usaba.
+5. **titilar**
+   - Why selected: 8 lifetime misses; recent miss 13d, 14d, 14d; 3 lapses; short 4d interval
+   - Anki sentence: A lo lejos, una luz empezó a titilar en la oscuridad.
 
-5. **periplo**
-   - Base form: el periplo
-   - Why selected: 7 lifetime misses; recent miss 11d, 12d, 12d; 3 lapses; short 4d interval
-   - Anki sentence: Parecía un croquis de orientación usado por un loco, en un periplo interior que existía solo en su mente.
+6. **cuneta**
+   - Why selected: 17 lifetime misses; recent miss 18d, 23d, 23d; 11 lapses; short 8d interval
+   - Anki sentence: Se pasó al rectificar y el Cadillac se salió de la carretera, chocó con la cuneta y saltó dando volteretas en el aire.
 
-6. **farragoso**
-   - Why selected: 7 lifetime misses; recent miss 17d, 21d, 21d; 3 lapses; short 6d interval
-   - Anki sentence: El informe era tan farragoso que costaba entender sus conclusiones.
+7. **se desbocó**
+   - Base form: desbocarse
+   - Why selected: 23 lifetime misses; recent miss 1d, 26d; 14 lapses; short 2d interval
+   - Anki sentence: Al ver al perro suelto, el caballo se desbocó.
 
-7. **carencias**
-   - Why selected: 31 lifetime misses; recent miss 4d, 14d; 28 lapses; short 4d interval
-   - Anki sentence: Él es el encargado de detectar las carencias y ayudar a solventarlas.
+8. **escocían**
+   - Base form: escocer
+   - Why selected: 8 lifetime misses; recent miss 9d, 9d, 9d; 3 lapses; short 4d interval
+   - Anki sentence: Después de nadar, los ojos le escocían por el cloro.
 
-8. **susodicho**
-   - Why selected: 14 lifetime misses; recent miss 30d; 8 lapses; short 10d interval
-   - Anki sentence: Cuando el susodicho dejó a la otra, ya era tarde.
+9. **aprobar**
+   - Why selected: 16 lifetime misses; recent miss 16d, 18d, 18d; 11 lapses; short 6d interval
+   - Anki sentence: Los estudiantes deben estudiar para aprobar el examen.
 
-9. **un allegado**
-   - Why selected: 8 lifetime misses; recent miss 9d, 9d, 9d; 2 lapses; short 3d interval
-   - Anki sentence: Llamó a un allegado para contarle lo sucedido.
-
-10. **desbordado**
-   - Why selected: 39 lifetime misses; recent miss 17d, 27d; 27 lapses; short 6d interval
-   - Anki sentence: Tengo la impresión de que mi padre se sentía desbordado por ella.
+10. **porque sí**
+   - Why selected: 8 lifetime misses; recent miss 18d, 28d; 4 lapses; short 9d interval
+   - Anki sentence: No puedes cambiar las reglas porque sí.

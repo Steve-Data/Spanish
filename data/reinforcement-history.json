@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-17",
-      "targets": [
-        "desbocado",
-        "la colilla",
-        "desaforado",
-        "un facón",
-        "la soltura",
-        "remolcar",
-        "no dar pie con bola",
-        "morador",
-        "apañarse con",
-        "engreído"
-      ],
-      "generated_at": "2026-10-17T05:00:25"
-    },
-    {
       "date": "2026-10-18",
       "targets": [
         "desbocado",
@@ -959,6 +943,22 @@
         "desbordado"
       ],
       "generated_at": "2026-12-16T05:00:24"
+    },
+    {
+      "date": "2026-12-17",
+      "targets": [
+        "pocilga",
+        "el latón",
+        "impelido",
+        "salir despedido",
+        "titilar",
+        "cuneta",
+        "se desbocó",
+        "escocían",
+        "aprobar",
+        "porque sí"
+      ],
+      "generated_at": "2026-12-17T05:00:26"
     }
   ]
 }
