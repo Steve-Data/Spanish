@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-18",
-      "targets": [
-        "desbocado",
-        "la colilla",
-        "desaforado",
-        "ociosas",
-        "aprobar",
-        "combado",
-        "incautar",
-        "tiritar",
-        "estar tirado",
-        "aventar"
-      ],
-      "generated_at": "2026-10-18T05:00:24"
-    },
-    {
       "date": "2026-10-19",
       "targets": [
         "desaforado",
@@ -959,6 +943,22 @@
         "porque sí"
       ],
       "generated_at": "2026-12-17T05:00:26"
+    },
+    {
+      "date": "2026-12-18",
+      "targets": [
+        "pocilga",
+        "el latón",
+        "impelido",
+        "echar a perder",
+        "hacer un rasguño",
+        "bajar un cambio",
+        "la colilla",
+        "se pegó algo",
+        "estar pirado",
+        "una pepa"
+      ],
+      "generated_at": "2026-12-18T05:00:25"
     }
   ]
 }
