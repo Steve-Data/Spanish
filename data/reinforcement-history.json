@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-19",
-      "targets": [
-        "desaforado",
-        "desbocado",
-        "la colilla",
-        "irrisoriamente",
-        "a desgano",
-        "refunfuñar",
-        "echar a perder",
-        "salir despedido",
-        "desbordado",
-        "azuzar"
-      ],
-      "generated_at": "2026-10-19T05:00:25"
-    },
-    {
       "date": "2026-10-20",
       "targets": [
         "desbocado",
@@ -959,6 +943,22 @@
         "una pepa"
       ],
       "generated_at": "2026-12-18T05:00:25"
+    },
+    {
+      "date": "2026-12-19",
+      "targets": [
+        "pocilga",
+        "impelido",
+        "el latón",
+        "salir despedido",
+        "a desgano",
+        "desdeñosa",
+        "impartir",
+        "palurdo",
+        "las fauces",
+        "a cambio"
+      ],
+      "generated_at": "2026-12-19T05:00:25"
     }
   ]
 }
