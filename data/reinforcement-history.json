@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-20",
-      "targets": [
-        "desbocado",
-        "desaforado",
-        "la colilla",
-        "escabroso",
-        "mecer",
-        "farfullar",
-        "despotricando",
-        "el contrincante",
-        "aventar",
-        "entrañables"
-      ],
-      "generated_at": "2026-10-20T05:00:24"
-    },
-    {
       "date": "2026-10-21",
       "targets": [
         "desaforado",
@@ -959,6 +943,22 @@
         "a cambio"
       ],
       "generated_at": "2026-12-19T05:00:25"
+    },
+    {
+      "date": "2026-12-20",
+      "targets": [
+        "pocilga",
+        "el latón",
+        "impelido",
+        "a desgano",
+        "están embobados",
+        "hosco",
+        "infundir",
+        "se pegó algo",
+        "galpón",
+        "aterida"
+      ],
+      "generated_at": "2026-12-20T05:00:25"
     }
   ]
 }
