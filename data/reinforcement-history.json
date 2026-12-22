@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-22",
-      "targets": [
-        "desaforado",
-        "desbocado",
-        "la colilla",
-        "un vericueto",
-        "extrañada",
-        "desdeñosa",
-        "zamarrear",
-        "la puerta corrediza",
-        "no estar para hacer algo",
-        "afanarse"
-      ],
-      "generated_at": "2026-10-22T05:00:25"
-    },
-    {
       "date": "2026-10-23",
       "targets": [
         "desaforado",
@@ -959,6 +943,22 @@
         "recluyeron"
       ],
       "generated_at": "2026-12-21T05:00:24"
+    },
+    {
+      "date": "2026-12-22",
+      "targets": [
+        "pocilga",
+        "el piringundín",
+        "el latón",
+        "con todo",
+        "bajar un cambio",
+        "estar reventado",
+        "carencias",
+        "el mingitorio",
+        "el recorrido",
+        "una pepa"
+      ],
+      "generated_at": "2026-12-22T05:00:24"
     }
   ]
 }
