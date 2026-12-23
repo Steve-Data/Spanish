@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-23",
-      "targets": [
-        "desaforado",
-        "desbocado",
-        "la colilla",
-        "encarecidamente",
-        "escamosa",
-        "remolcar",
-        "olor a encierro",
-        "estar abarrotado",
-        "recostarme",
-        "acoplarse"
-      ],
-      "generated_at": "2026-10-23T05:00:25"
-    },
-    {
       "date": "2026-10-24",
       "targets": [
         "desaforado",
@@ -959,6 +943,22 @@
         "una pepa"
       ],
       "generated_at": "2026-12-22T05:00:24"
+    },
+    {
+      "date": "2026-12-23",
+      "targets": [
+        "pocilga",
+        "el piringundín",
+        "el latón",
+        "desbocado",
+        "darse manija",
+        "darse de baja",
+        "desaforado",
+        "sobremanera",
+        "extraviada",
+        "una bocanada"
+      ],
+      "generated_at": "2026-12-23T05:00:29"
     }
   ]
 }
