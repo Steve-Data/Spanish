@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-24",
-      "targets": [
-        "desaforado",
-        "desbocado",
-        "la colilla",
-        "un facón",
-        "retozar",
-        "aprobar",
-        "porfiada",
-        "pérfida",
-        "reacomodarse",
-        "apresar"
-      ],
-      "generated_at": "2026-10-24T05:00:24"
-    },
-    {
       "date": "2026-10-25",
       "targets": [
         "desaforado",
@@ -959,6 +943,22 @@
         "una bocanada"
       ],
       "generated_at": "2026-12-23T05:00:29"
+    },
+    {
+      "date": "2026-12-24",
+      "targets": [
+        "pocilga",
+        "el piringundín",
+        "el latón",
+        "desbocado",
+        "sí que",
+        "un boquete",
+        "desdeñosa",
+        "la puerta corrediza",
+        "achispado",
+        "la coraza"
+      ],
+      "generated_at": "2026-12-24T05:00:26"
     }
   ]
 }

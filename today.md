@@ -1,6 +1,6 @@
 # Spanish Reinforcement Words
 
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 Use these exact Spanish targets in today's Spanish practice. Work them naturally into exercises.
 
@@ -8,12 +8,12 @@ Use these exact Spanish targets in today's Spanish practice. Work them naturally
 2. **el piringundín** - seedy bar; low-class nightclub (Arg)
 3. **el latón** - brass
 4. **desbocado** - out of control; runaway; baggy
-5. **darse manija** - to get oneself worked up (Arg)
-6. **darse de baja** - to unsubscribe; to cancel a membership or service
-7. **desaforado** - frantic; unrestrained; out of control
-8. **sobremanera** - excessively; greatly
-9. **extraviada** - lost; misplaced; astray (adj)
-10. **una bocanada** - a breath; puff; gust (of wind)
+5. **sí que** - really; certainly; indeed
+6. **un boquete** - a large hole; a breach
+7. **desdeñosa** - disdainful; scornful; contemptuous (adj)
+8. **la puerta corrediza** - sliding door
+9. **achispado** - buzzed; tipsy; slightly intoxicated
+10. **la coraza** - armor; protective shell
 
 ## Context
 
@@ -21,41 +21,41 @@ These were selected from Anki review history, with priority for recent misses, r
 
 1. **pocilga**
    - Base form: la pocilga
-   - Why selected: 21 lifetime misses; recent miss 16d, 17d, 17d; 5 lapses; short 4d interval
+   - Why selected: 21 lifetime misses; recent miss 17d, 18d, 18d; 5 lapses; short 4d interval
    - Anki sentence: Como si esta pocilga que llama empresa valiese algo.
 
 2. **el piringundín**
-   - Why selected: 14 lifetime misses; recent miss 28d, 28d, 28d; 3 lapses; short 1d interval
+   - Why selected: 14 lifetime misses; recent miss 29d, 29d, 29d; 3 lapses; short 1d interval
    - Anki sentence: La policía cerró el piringundín por las peleas de cada noche.
 
 3. **el latón**
-   - Why selected: 12 lifetime misses; recent miss 21d, 21d, 21d; 5 lapses; short 1d interval
+   - Why selected: 12 lifetime misses; recent miss 22d, 22d, 22d; 5 lapses; short 1d interval
    - Anki sentence: Para fabricar la placa, eligieron el latón en vez del bronce.
 
 4. **desbocado**
-   - Why selected: 33 lifetime misses; recent miss 21d, 21d; 15 lapses; short 8d interval
+   - Why selected: 33 lifetime misses; recent miss 22d, 22d; 15 lapses; short 8d interval
    - Anki sentence: El caballo corrió desbocado por la calle.
 
-5. **darse manija**
-   - Why selected: 11 lifetime misses; recent miss 28d, 29d, 29d; 5 lapses; short 8d interval
-   - Anki sentence: Intentó dejar de darse manija con problemas que todavía no habían ocurrido.
+5. **sí que**
+   - Why selected: 10 lifetime misses; recent miss 28d, 29d, 29d; 5 lapses; short 6d interval
+   - Anki sentence: Esta vez sí que tenemos un problema serio.
 
-6. **darse de baja**
-   - Why selected: 9 lifetime misses; recent miss 26d, 28d, 29d; 5 lapses; short 4d interval
-   - Anki sentence: Decidió darse de baja del servicio porque ya no lo usaba.
+6. **un boquete**
+   - Why selected: 9 lifetime misses; recent miss 4d, 4d, 4d; 3 lapses; short 1d interval
+   - Anki sentence: Escaparon por un boquete en la pared.
 
-7. **desaforado**
-   - Why selected: 28 lifetime misses; recent miss 30d; 14 lapses; short 9d interval
-   - Anki sentence: Salió del bosque gritando desaforado y pidiendo ayuda.
+7. **desdeñosa**
+   - Why selected: 41 lifetime misses; recent miss 7d, 9d, 27d; 28 lapses; short 4d interval
+   - Anki sentence: Es difícil no sentirse herido cuando alguien es tan desdeñosa al hablar.
 
-8. **sobremanera**
-   - Why selected: 17 lifetime misses; recent miss 9d; 13 lapses; short 3d interval
-   - Anki sentence: Ella disfruta pintar sobremanera, ya que le permite expresar sus emociones.
+8. **la puerta corrediza**
+   - Why selected: 9 lifetime misses; recent miss 8d, 14d; 6 lapses; short 3d interval
+   - Anki sentence: Abrió la puerta corrediza que daba al vestidor.
 
-9. **extraviada**
-   - Why selected: 18 lifetime misses; recent miss 26d, 26d; 12 lapses; short 9d interval
-   - Anki sentence: Decidí buscar la carta extraviada en el fondo del cajón.
+9. **achispado**
+   - Why selected: 19 lifetime misses; recent miss 5d; 12 lapses; short 5d interval
+   - Anki sentence: Después de tomar unos tragos, él empezó a sentirse achispado y a contar chistes.
 
-10. **una bocanada**
-   - Why selected: 12 lifetime misses; recent miss 6d; 10 lapses; short 6d interval
-   - Anki sentence: Después de correr, necesito tomar una bocanada de aire fresco.
+10. **la coraza**
+   - Why selected: 13 lifetime misses; recent miss 5d, 23d; 7 lapses; short 2d interval
+   - Anki sentence: Con el tiempo, dejó caer la coraza que la protegía.
