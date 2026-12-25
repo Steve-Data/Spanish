@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-25",
-      "targets": [
-        "desaforado",
-        "desbocado",
-        "la colilla",
-        "escabroso",
-        "están embobados",
-        "artero",
-        "augurar",
-        "un vericueto",
-        "desdeñosa",
-        "la arcilla"
-      ],
-      "generated_at": "2026-10-25T05:00:24"
-    },
-    {
       "date": "2026-10-26",
       "targets": [
         "desbocado",
@@ -959,6 +943,22 @@
         "la coraza"
       ],
       "generated_at": "2026-12-24T05:00:26"
+    },
+    {
+      "date": "2026-12-25",
+      "targets": [
+        "pocilga",
+        "el piringundín",
+        "el latón",
+        "retozar",
+        "alharaca",
+        "farfullar",
+        "farragoso",
+        "se apretujó",
+        "asolado",
+        "puterío"
+      ],
+      "generated_at": "2026-12-25T05:00:26"
     }
   ]
 }
