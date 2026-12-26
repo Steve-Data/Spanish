@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-26",
-      "targets": [
-        "desbocado",
-        "desaforado",
-        "se apretujó",
-        "la colilla",
-        "ociosas",
-        "escabroso",
-        "extrañada",
-        "regañadientes",
-        "la aparición",
-        "ventisquero"
-      ],
-      "generated_at": "2026-10-26T05:00:24"
-    },
-    {
       "date": "2026-10-27",
       "targets": [
         "se apretujó",
@@ -959,6 +943,22 @@
         "puterío"
       ],
       "generated_at": "2026-12-25T05:00:26"
+    },
+    {
+      "date": "2026-12-26",
+      "targets": [
+        "pocilga",
+        "el piringundín",
+        "el latón",
+        "a desgano",
+        "salir despedido",
+        "peluca",
+        "hosco",
+        "empañar",
+        "porque sí",
+        "arrebatar"
+      ],
+      "generated_at": "2026-12-26T05:00:24"
     }
   ]
 }
