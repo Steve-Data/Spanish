@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-28",
-      "targets": [
-        "se apretujó",
-        "desbocado",
-        "desaforado",
-        "un berretín",
-        "atenazar",
-        "empañar",
-        "apañarse con",
-        "azuzar",
-        "un motín",
-        "afanarse"
-      ],
-      "generated_at": "2026-10-28T05:00:25"
-    },
-    {
       "date": "2026-10-29",
       "targets": [
         "se apretujó",
@@ -959,6 +943,22 @@
         "recostarme"
       ],
       "generated_at": "2026-12-27T05:00:26"
+    },
+    {
+      "date": "2026-12-28",
+      "targets": [
+        "pocilga",
+        "impelido",
+        "el latón",
+        "desdeñosa",
+        "desdichado",
+        "susodicho",
+        "con todo",
+        "irrebatible",
+        "cangrejos",
+        "infundir"
+      ],
+      "generated_at": "2026-12-28T05:00:26"
     }
   ]
 }
