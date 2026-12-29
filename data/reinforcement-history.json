@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-29",
-      "targets": [
-        "se apretujó",
-        "desaforado",
-        "roñosa",
-        "desbocado",
-        "extrañada",
-        "incautar",
-        "un tirón",
-        "azorado",
-        "desde luego",
-        "lastimero"
-      ],
-      "generated_at": "2026-10-29T05:00:24"
-    },
-    {
       "date": "2026-10-30",
       "targets": [
         "roñosa",
@@ -959,6 +943,22 @@
         "infundir"
       ],
       "generated_at": "2026-12-28T05:00:26"
+    },
+    {
+      "date": "2026-12-29",
+      "targets": [
+        "pocilga",
+        "impelido",
+        "el latón",
+        "peluca",
+        "la colilla",
+        "engreído",
+        "un facón",
+        "puterío",
+        "fajo",
+        "galpón"
+      ],
+      "generated_at": "2026-12-29T05:00:29"
     }
   ]
 }
