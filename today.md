@@ -1,19 +1,19 @@
 # Spanish Reinforcement Words
 
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 Use these exact Spanish targets in today's Spanish practice. Work them naturally into exercises.
 
 1. **pocilga** - pigsty; filthy or contemptible place
-2. **impelido** - driven; compelled
-3. **el latón** - brass
-4. **peluca** - wig; hairpiece
-5. **la colilla** - cigarette butt
-6. **engreído** - vain; conceited; stuck-up
-7. **un facón** - a large gaucho knife (Arg)
-8. **puterío** - scandalous gossip; drama
-9. **fajo** - bundle; stack; wad; roll (not: fardo)
-10. **galpón** - warehouse; storehouse (Arg/Uru)
+2. **el latón** - brass
+3. **titilar** - to twinkle; to flicker
+4. **salir despedido** - to be sent flying; to be thrown clear
+5. **ociosas** - idle; inactive; unoccupied; pointless
+6. **susodicho** - aforementioned
+7. **refunfuñar** - to grumble; to mutter complaints (not: rezongar)
+8. **hacer jugar eso a su favor** - to use that to one's advantage
+9. **se desbocó** - to run away; to bolt
+10. **despiadada** - ruthless, pitiless, cruel; showing no mercy
 
 ## Context
 
@@ -21,41 +21,43 @@ These were selected from Anki review history, with priority for recent misses, r
 
 1. **pocilga**
    - Base form: la pocilga
-   - Why selected: 21 lifetime misses; recent miss 22d, 23d, 23d; 5 lapses; short 6d interval
+   - Why selected: 21 lifetime misses; recent miss 23d, 24d, 24d; 5 lapses; short 6d interval
    - Anki sentence: Como si esta pocilga que llama empresa valiese algo.
 
-2. **impelido**
-   - Why selected: 12 lifetime misses; recent miss 19d, 27d, 27d; 3 lapses; short 5d interval
-   - Anki sentence: Se sintió impelido por la curiosidad a abrir aquella puerta.
-
-3. **el latón**
-   - Why selected: 12 lifetime misses; recent miss 27d, 27d, 27d; 5 lapses; short 4d interval
+2. **el latón**
+   - Why selected: 12 lifetime misses; recent miss 28d, 28d, 28d; 5 lapses; short 3d interval
    - Anki sentence: Para fabricar la placa, eligieron el latón en vez del bronce.
 
-4. **peluca**
-   - Why selected: 10 lifetime misses; recent miss 11d, 29d, 30d; 9 lapses; short 10d interval
-   - Anki sentence: Ella decidió comprar una peluca para asistir a la fiesta de disfraces.
+3. **titilar**
+   - Why selected: 10 lifetime misses; recent miss 26d, 27d, 27d; 5 lapses; short 5d interval
+   - Anki sentence: A lo lejos, una luz empezó a titilar en la oscuridad.
 
-5. **la colilla**
-   - Why selected: 12 lifetime misses; 4 lapses; 21d interval
-   - Anki sentence: Apagó la colilla antes de tirarla.
+4. **salir despedido**
+   - Why selected: 13 lifetime misses; recent miss 14d, 14d, 18d; 7 lapses; short 8d interval
+   - Anki sentence: El pasajero podría salir despedido si no usa el cinturón.
 
-6. **engreído**
-   - Why selected: 26 lifetime misses; recent miss 4d, 8d, 30d; 19 lapses; short 4d interval
-   - Anki sentence: No me gusta su actitud, es muy engreído.
+5. **ociosas**
+   - Base form: ocioso
+   - Why selected: 19 lifetime misses; recent miss 16d, 24d; 14 lapses; short 6d interval
+   - Anki sentence: Las tardes ociosas le parecían interminables.
 
-7. **un facón**
-   - Why selected: 13 lifetime misses; recent miss 18d; 5 lapses; short 10d interval
-   - Anki sentence: Llevaba un facón envainado junto al cinturón.
+6. **susodicho**
+   - Why selected: 15 lifetime misses; recent miss 5d; 9 lapses; short 3d interval
+   - Anki sentence: Cuando el susodicho dejó a la otra, ya era tarde.
 
-8. **puterío**
-   - Why selected: 20 lifetime misses; recent miss 27d; 10 lapses; short 10d interval
-   - Anki sentence: Se armó un puterío cuando revelaron el secreto.
+7. **refunfuñar**
+   - Why selected: 18 lifetime misses; recent miss 25d; 11 lapses; short 10d interval
+   - Anki sentence: El anciano empezó a refunfuñar cuando apagaron la televisión.
 
-9. **fajo**
-   - Why selected: 12 lifetime misses; recent miss 20d; 8 lapses; short 7d interval
-   - Anki sentence: Quiero comprar un fajo de billetes para ahorrar dinero.
+8. **hacer jugar eso a su favor**
+   - Why selected: 9 lifetime misses; recent miss 8d, 22d, 30d; 5 lapses; short 4d interval
+   - Anki sentence: Sabía que tenía buenos contactos y pensaba hacer jugar eso a su favor.
 
-10. **galpón**
-   - Why selected: 15 lifetime misses; recent miss 11d, 17d, 25d; 10 lapses; short 6d interval
-   - Anki sentence: En el parque se construyó un galpón.
+9. **se desbocó**
+   - Base form: desbocarse
+   - Why selected: 24 lifetime misses; recent miss 8d, 14d; 15 lapses; short 3d interval
+   - Anki sentence: Al ver al perro suelto, el caballo se desbocó.
+
+10. **despiadada**
+   - Why selected: 39 lifetime misses; recent miss 6d, 9d; 24 lapses; short 3d interval
+   - Anki sentence: La naturaleza puede ser despiadada con los más débiles.
