@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-31",
-      "targets": [
-        "roñosa",
-        "la aparición",
-        "desaforado",
-        "un facón",
-        "retozar",
-        "están embobados",
-        "salir despedido",
-        "combado",
-        "idónea",
-        "por cierto"
-      ],
-      "generated_at": "2026-10-31T05:00:25"
-    },
-    {
       "date": "2026-11-01",
       "targets": [
         "desaforado",
@@ -959,6 +943,22 @@
         "despiadada"
       ],
       "generated_at": "2026-12-30T05:00:24"
+    },
+    {
+      "date": "2026-12-31",
+      "targets": [
+        "pocilga",
+        "el latón",
+        "titilar",
+        "guardarse de",
+        "embaucar",
+        "anonadado",
+        "el piringundín",
+        "carencias",
+        "impartir",
+        "sí que"
+      ],
+      "generated_at": "2026-12-31T05:00:24"
     }
   ]
 }
