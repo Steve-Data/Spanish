@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-01",
-      "targets": [
-        "desaforado",
-        "roñosa",
-        "desbocado",
-        "la soltura",
-        "hacerse una paja",
-        "remisos",
-        "así como así",
-        "aprobar",
-        "engreído",
-        "con todo"
-      ],
-      "generated_at": "2026-11-01T05:00:24"
-    },
-    {
       "date": "2026-11-02",
       "targets": [
         "desaforado",
@@ -959,6 +943,22 @@
         "sí que"
       ],
       "generated_at": "2026-12-31T05:00:24"
+    },
+    {
+      "date": "2027-01-01",
+      "targets": [
+        "pocilga",
+        "el latón",
+        "guardarse de",
+        "desbocado",
+        "darse manija",
+        "estar sacado",
+        "precipitadamente",
+        "desbordar",
+        "extrañada",
+        "comillas"
+      ],
+      "generated_at": "2027-01-01T05:00:26"
     }
   ]
 }
