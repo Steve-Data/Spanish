@@ -1,22 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-02",
-      "targets": [
-        "desaforado",
-        "roñosa",
-        "desbocado",
-        "la colilla",
-        "a desgano",
-        "susodicho",
-        "afanarse",
-        "morador",
-        "verse abocado a",
-        "transigir con"
-      ],
-      "generated_at": "2026-11-02T05:00:24"
-    },
-    {
       "date": "2026-11-03",
       "targets": [
         "desaforado",
@@ -959,6 +943,22 @@
         "comillas"
       ],
       "generated_at": "2027-01-01T05:00:26"
+    },
+    {
+      "date": "2027-01-02",
+      "targets": [
+        "pocilga",
+        "titilar",
+        "guardarse de",
+        "impelido",
+        "se apretujó",
+        "desdichado",
+        "cangrejos",
+        "sobremanera",
+        "disparatado",
+        "achispado"
+      ],
+      "generated_at": "2027-01-02T05:00:26"
     }
   ]
 }

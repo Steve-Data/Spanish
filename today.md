@@ -1,19 +1,19 @@
 # Spanish Reinforcement Words
 
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 Use these exact Spanish targets in today's Spanish practice. Work them naturally into exercises.
 
 1. **pocilga** - pigsty; filthy or contemptible place
-2. **el latón** - brass
+2. **titilar** - to twinkle; to flicker
 3. **guardarse de** - to take care not to; to refrain from
-4. **desbocado** - out of control; runaway; baggy
-5. **darse manija** - to get oneself worked up (Arg)
-6. **estar sacado** - to be beside oneself; to be extremely agitated (Arg)
-7. **precipitadamente** - hastily; rashly; abruptly
-8. **desbordar** - to overflow; to spill over
-9. **extrañada** - surprised, puzzled, taken aback; not “missed”
-10. **comillas** - quotation marks
+4. **impelido** - driven; compelled
+5. **se apretujó** - squeezed or huddled close
+6. **desdichado** - unfortunate; wretched; unlucky; miserable (adj)
+7. **cangrejos** - crabs
+8. **sobremanera** - excessively; greatly
+9. **disparatado** - absurd, nonsensical, wildly unreasonable
+10. **achispado** - buzzed; tipsy; slightly intoxicated
 
 ## Context
 
@@ -21,41 +21,42 @@ These were selected from Anki review history, with priority for recent misses, r
 
 1. **pocilga**
    - Base form: la pocilga
-   - Why selected: 22 lifetime misses; recent miss 25d, 26d, 26d; 6 lapses; short 2d interval
+   - Why selected: 22 lifetime misses; recent miss 26d, 27d, 27d; 6 lapses; short 2d interval
    - Anki sentence: Como si esta pocilga que llama empresa valiese algo.
 
-2. **el latón**
-   - Why selected: 12 lifetime misses; recent miss 30d, 30d, 30d; 5 lapses; short 3d interval
-   - Anki sentence: Para fabricar la placa, eligieron el latón en vez del bronce.
+2. **titilar**
+   - Why selected: 11 lifetime misses; recent miss 29d, 30d, 30d; 6 lapses; short 2d interval
+   - Anki sentence: A lo lejos, una luz empezó a titilar en la oscuridad.
 
 3. **guardarse de**
-   - Why selected: 13 lifetime misses; recent miss 11d, 22d, 23d; 7 lapses; short 7d interval
+   - Why selected: 13 lifetime misses; recent miss 12d, 23d, 24d; 7 lapses; short 7d interval
    - Anki sentence: Prefirió guardarse de revelar el secreto.
 
-4. **desbocado**
-   - Why selected: 33 lifetime misses; recent miss 30d, 30d; 15 lapses; short 10d interval
-   - Anki sentence: El caballo corrió desbocado por la calle.
+4. **impelido**
+   - Why selected: 12 lifetime misses; recent miss 21d, 21d, 23d; 3 lapses; short 9d interval
+   - Anki sentence: Se sintió impelido por la curiosidad a abrir aquella puerta.
 
-5. **darse manija**
-   - Why selected: 11 lifetime misses; recent miss 25d, 28d; 5 lapses; short 6d interval
-   - Anki sentence: Intentó dejar de darse manija con problemas que todavía no habían ocurrido.
+5. **se apretujó**
+   - Base form: apretujarse
+   - Why selected: 13 lifetime misses; recent miss 12d, 12d; 5 lapses; short 8d interval
+   - Anki sentence: Para caber en el asiento, se apretujó junto a Beth.
 
-6. **estar sacado**
-   - Why selected: 7 lifetime misses; recent miss 2d, 4d; 4 lapses; short 4d interval
-   - Anki sentence: Después de la discusión, parecía estar sacado y gritaba sin parar.
+6. **desdichado**
+   - Why selected: 45 lifetime misses; recent miss 12d, 18d; 32 lapses; short 8d interval
+   - Anki sentence: Es desdichado no poder encontrar la felicidad en la vida.
 
-7. **precipitadamente**
-   - Why selected: 9 lifetime misses; recent miss 5d, 14d; 7 lapses; short 5d interval
-   - Anki sentence: Decidí abandonar el proyecto precipitadamente, sin pensar en las consecuencias.
+7. **cangrejos**
+   - Why selected: 9 lifetime misses; recent miss 10d, 27d; 8 lapses; short 5d interval
+   - Anki sentence: Quiero comprar cangrejos frescos para preparar una cena especial.
 
-8. **desbordar**
-   - Why selected: 12 lifetime misses; 9 lapses; short 12d interval
-   - Anki sentence: El río puede desbordar cuando llueve mucho.
+8. **sobremanera**
+   - Why selected: 17 lifetime misses; recent miss 19d; 13 lapses; short 8d interval
+   - Anki sentence: Ella disfruta pintar sobremanera, ya que le permite expresar sus emociones.
 
-9. **extrañada**
-   - Why selected: 38 lifetime misses; recent miss 8d; 29 lapses; short 9d interval
-   - Anki sentence: Ella se siente extrañada al pensar en sus amigos que viven lejos.
+9. **disparatado**
+   - Why selected: 37 lifetime misses; recent miss 24d, 29d; 22 lapses; short 10d interval
+   - Anki sentence: Me parece un plan completamente disparatado.
 
-10. **comillas**
-   - Why selected: 6 lifetime misses; recent miss 3d, 12d, 23d; 4 lapses; short 2d interval
-   - Anki sentence: Las comillas son superfluas.
+10. **achispado**
+   - Why selected: 19 lifetime misses; recent miss 14d; 12 lapses; short 7d interval
+   - Anki sentence: Después de tomar unos tragos, él empezó a sentirse achispado y a contar chistes.
